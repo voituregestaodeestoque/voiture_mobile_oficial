@@ -56,7 +56,7 @@ export default function EntryScreen({ navigation }) {
         modalOverlay: 'rgba(0, 0, 0, 0.75)',
       }
     : {
-        background: '#FFFFFF',
+        background: '#F1F5F9',
         card: '#FFFFFF',
         cardSecondary: '#F0F5F8',
         text: '#0F172A',
