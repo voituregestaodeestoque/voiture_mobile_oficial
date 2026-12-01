@@ -82,9 +82,9 @@ function TabNavigator({ route }) {
 
           alignSelf: 'center',
 
-          height: 68,
+          height: 58,
 
-          marginBottom: 8,
+          marginBottom: 50,
 
           backgroundColor: darkMode
             ? '#0B1018'
